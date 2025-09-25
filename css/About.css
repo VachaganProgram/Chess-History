@@ -1,0 +1,435 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+        font-family: 'Roboto', sans-serif;
+    /* Шахматный фон */
+       background-color: #fff;
+    background-image: 
+        linear-gradient(45deg, #000000 25%, transparent 25%), 
+        linear-gradient(-45deg, #000000 25%, transparent 25%), 
+        linear-gradient(45deg, transparent 75%, #000000 75%), 
+        linear-gradient(-45deg, transparent 75%, #000000 75%);
+    background-size: 130px 130px; /* Increased size of chessboard squares */
+    background-position: 0 0, 0 65px, 65px -65px, -65px 0px;
+
+    
+    color: #2c3e50;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #2c3e50, #4a6a88);
+    color: white;
+    width: 100%;
+    padding: 20px 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    flex-wrap: wrap;
+}
+
+header .logo img {
+    width: 80px;
+    transition: transform 0.3s ease;
+}
+
+header .logo img:hover {
+    transform: scale(1.1);
+}
+
+.main-nav {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6em;
+    font-weight: 700;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.main-nav a:hover {
+    color: #f1c40f;
+    transform: translateY(-2px);
+}
+
+.language-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-display {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dropdown-display:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.dropdown-display img {
+    width: 32px;
+    height: 22px;
+    border-radius: 4px;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 120%;
+    left: 0;
+    background: white;
+    list-style: none;
+    color: #2c3e50;
+    padding: 10px 0;
+    margin: 0;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    display: none;
+    min-width: 120px;
+    z-index: 10;
+}
+
+.dropdown-menu li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dropdown-menu li img {
+    width: 28px;
+    height: 18px;
+}
+
+.dropdown-menu li:hover {
+    background: #f1f1f1;
+}
+
+.language-dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+#menu-checkbox {
+    display: none;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.menu-toggle span {
+    display: block;
+    height: 4px;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 95%;
+    max-width: 1400px;
+    padding: 50px 20px;
+}
+
+section {
+    margin-bottom: 80px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#about-description {
+    background: linear-gradient(135deg, #ffffff, #f8f9fa);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#about-description:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+#about-description::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, #2c3e50, #f1c40f);
+    z-index: 1;
+}
+
+#about-description h1 {
+    font-size: 3.2em;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    position: relative;
+    text-transform: uppercase;
+}
+
+#about-description h1::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #f1c40f;
+    margin: 10px auto;
+    border-radius: 2px;
+}
+
+#about-description p {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #444;
+    text-align: justify;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 10px 0;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+section h2 {
+    font-size: 3.5em;
+    margin-bottom: 40px;
+    color: #2c3e50;
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    
+}
+
+section p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    max-width: 800px;
+    text-align: justify;
+    margin-bottom: 20px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+
+}
+#chess-pieces #card_info p:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+
+}
+.pieces-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.piece-card {
+    width: 300px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.piece-card:hover {
+    transform: scale(1.05);
+}
+
+.piece-card img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.piece-card h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.piece-card p {
+    font-size: 1em;
+}
+
+.champion-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.champ-card {
+    width: 300px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.champ-card:hover {
+    transform: scale(1.05);
+}
+
+.champ-card img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.champ-card h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.champ-card p {
+    font-size: 1em;
+}
+
+.champ-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.champ-card a:hover {
+    color: #f1c40f;
+}
+
+@media screen and (max-width: 1200px) {
+    section h1, section h2 { font-size: 3em; }
+    #about-description { padding: 30px; }
+    #about-description h1 { font-size: 2.8em; }
+}
+
+@media screen and (max-width: 800px) {
+    .main-nav {
+        position: fixed;
+        top: 0;
+        left: -250px;
+        width: 250px;
+        height: 100%;
+        background-color: #2c3e50;
+        flex-direction: column;
+        padding: 60px 20px;
+        gap: 20px;
+        transition: left 0.3s ease;
+        z-index: 100;
+    }
+
+    .main-nav a {
+        font-size: 1.5em;
+        font-weight: bold;
+        color: white;
+        text-decoration: none;
+    }
+
+    #menu-checkbox:checked + .menu-toggle + .main-nav {
+        left: 0;
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 22px;
+        cursor: pointer;
+        margin-left: 10px;
+        order: 2;
+    }
+
+    .menu-toggle span {
+        display: block;
+        height: 4px;
+        background-color: white;
+        border-radius: 2px;
+        transition: all 0.3s ease;
+    }
+
+    .language-dropdown {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        order: 1;
+        margin-left: auto;
+    }
+
+    header {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        padding: 10px 20px;
+    }
+
+    #about-description { padding: 20px; }
+    #about-description h1 { font-size: 2.2em; }
+    #about-description p { font-size: 1.1em; line-height: 1.7; }
+}
+
+@media screen and (max-width: 768px) {
+    .main-nav { gap: 20px; }
+    section h1, section h2 { font-size: 2.5em; }
+    .piece-card, .champ-card { flex-direction: column; text-align: center; }
+    .piece-card h3, .champ-card h3 { margin-right: 0; margin-bottom: 10px; }
+    #about-description h1 { font-size: 2em; }
+    #about-description p { font-size: 1em; }
+}

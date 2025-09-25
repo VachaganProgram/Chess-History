@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess History</title>
+    <link rel="stylesheet" href="../css/About.css">
+    <link rel="icon" type="image/png" href="../Image/browser-logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="../index.html"><img src="../Image/chess-logo.png" alt="Chess Logo"></a>
+        </div>
+        <input type="checkbox" id="menu-checkbox">
+        <label for="menu-checkbox" class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <nav class="main-nav">
+            <a href="../index.html" data-lang-text="navHome">Home</a>
+            <a href="../html/About.html" data-lang-text="navAbout">About</a>
+            <a href="../html/Contact.html" data-lang-text="navContact">Contact</a>
+        </nav>
+        <div class="language-dropdown">
+            <div class="dropdown-display">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg" alt="EN">
+                <span>EN</span>
+            </div>
+            <ul class="dropdown-menu">
+                <li data-lang="am"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Flag_of_Armenia.svg" alt="AM"><span>AM</span></li>
+                <li data-lang="ru"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Flag_of_Russia.svg" alt="RU"><span>RU</span></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section id="about-description">
+            <h1 data-lang-text="aboutTitle">About Chess History</h1>
+            <div class="about-text-container">
+                <p class="about-text-part" data-lang-text="aboutText1">
+                    Chess, a timeless intellectual pursuit, emerged in India around the 6th century as chaturanga, a strategic game mirroring ancient warfare with infantry, cavalry, elephants, and chariots. By the 7th century, it reached Persia as shatranj, flourishing across the Islamic world through Arab conquests. By the 10th century, chess entered Europe via Spain and Sicily, transforming in the 15th century when the queen and bishop gained their modern powers, making the game faster and more dynamic.
+                </p>
+                <p class="about-text-part" data-lang-text="aboutText2">
+                    The first international chess tournament in London in 1851 heralded the era of competitive play. In 1886, Wilhelm Steinitz became the first official World Chess Champion, and in 1924, FIDE standardized the rules. Over centuries, legendary players like Emanuel Lasker, José Raúl Capablanca, Garry Kasparov, and Magnus Carlsen redefined chess with their positional, tactical, and dynamic styles.
+                </p>
+                <p class="about-text-part" data-lang-text="aboutText3">
+                    In the 20th century, chess became a Cold War battleground, with matches like Fischer vs. Spassky (1972) captivating the world. Today, chess thrives on online platforms, powered by AI like Deep Blue and Stockfish, and driven by prodigies like D Gukesh, who became the youngest world champion in 2024 at age 18. Chess remains a universal language of strategy, creativity, and competition.
+                </p>
+            </div>
+        </section>
+
+        <section id="chess-pieces">
+            <h2 data-lang-text="piecesTitle">Chess Pieces: History and Functions</h2>
+            <div id="card_info">
+                <p data-lang-text="piecesIntro">
+                The chess pieces have evolved from their ancient origins in chaturanga, where they represented military units, to their modern forms with unique movements and strategic roles. Each piece embodies a blend of historical symbolism and tactical power, contributing to the game's depth and appeal.
+            </p>
+            </div>
+            
+            <div class="pieces-cards">
+                <div class="piece-card">
+                    <img src="https://www.megachess.com/cdn/shop/products/mega-chess-buy-individual-chess-pieces-megachess-12-inch-light-plastic-king-giant-chess-piece-1099750430_800x.png?v=1751507922" alt="King">
+                    <h3 data-lang-text="kingName">King</h3>
+                    <p data-lang-text="kingDesc">
+                        The king, symbolizing the ruler in ancient warfare, moves one square in any direction. Its primary function is survival, as the game ends when it is checkmated. Historically, it was the general in chaturanga, emphasizing protection and limited mobility.
+                    </p>
+                </div>
+                <div class="piece-card">
+                    <img src="https://cdn11.bigcommerce.com/s-b9wfkq8cs8/images/stencil/1280x1280/products/16641/22337/NAJ85U1__10492.1688734660.jpg?c=2" alt="Queen">
+                    <h3 data-lang-text="queenName">Queen</h3>
+                    <p data-lang-text="queenDesc">
+                        The queen, the most powerful piece, moves any number of squares vertically, horizontally, or diagonally. It evolved from the weaker vizier in shatranj, gaining strength in the 15th century. Its versatility makes it central to attacks and defenses.
+                    </p>
+                </div>
+                <div class="piece-card">
+                    <img src="https://i.ebayimg.com/images/g/BEwAAOSwCKdmesbd/s-l400.jpg" alt="Rook">
+                    <h3 data-lang-text="rookName">Rook</h3>
+                    <p data-lang-text="rookDesc">
+                        The rook moves any number of squares along ranks or files, representing the chariot in early games. It is crucial for controlling open lines and castling with the king, providing strong endgame power.
+                    </p>
+                </div>
+                <div class="piece-card">
+                    <img src="https://www.megachess.com/cdn/shop/products/mega-chess-buy-individual-chess-pieces-megachess-13-inch-light-plastic-bishop-giant-chess-piece-1099750534.png?v=1751497791" alt="Bishop">
+                    <h3 data-lang-text="bishopName">Bishop</h3>
+                    <p data-lang-text="bishopDesc">
+                        The bishop moves diagonally any number of squares, originating from the elephant in chaturanga. Confined to one color, it excels in open positions and pairs well for controlling the board.
+                    </p>
+                </div>
+                <div class="piece-card">
+                    <img src="https://www.megachess.com/cdn/shop/products/mega-chess-buy-individual-chess-pieces-megachess-9-inch-light-plastic-knight-giant-chess-piece-1099752274.png?v=1751504969" alt="Knight">
+                    <h3 data-lang-text="knightName">Knight</h3>
+                    <p data-lang-text="knightDesc">
+                        The knight moves in an L-shape, jumping over pieces, derived from cavalry. Its unique movement allows it to attack unexpectedly, making it valuable in closed positions.
+                    </p>
+                </div>
+                <div class="piece-card">
+                    <img src="https://www.megachess.com/cdn/shop/products/mega-chess-buy-individual-chess-pieces-megachess-9-inch-light-plastic-pawn-giant-chess-piece-1099752277.png?v=1751501632" alt="Pawn">
+                    <h3 data-lang-text="pawnName">Pawn</h3>
+                    <p data-lang-text="pawnDesc">
+                        The pawn, representing infantry, moves forward one square but captures diagonally. It can advance two squares initially and promotes upon reaching the opposite rank, offering potential for transformation.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="champions">
+            <h2 data-lang-text="championsTitle">World Chess Champions</h2>
+            <div class="champion-cards">
+                <div class="champ-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKazrbh7yRwxpB5ZoDb53dU9QUsrsT230OJwWqnkghYrgxSSWyuT3IR8FmS1jrrkH_SgTY" alt="Steinitz">
+                    <h3>Wilhelm Steinitz (1886–1894)</h3>
+                    <p data-lang-text="steinitzText">
+                        Wilhelm Steinitz (1836–1900), Austrian-American, first official champion 1886-1894. Became champion by defeating Zukertort in 1886. Lost title to Lasker in 1894. Known as the father of modern positional chess. Best game: Steinitz vs von Bardeleben (1895).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Wilhelm_Steinitz" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Bundesarchiv_Bild_102-14194%2C_Emanuel_Lasker.jpg/250px-Bundesarchiv_Bild_102-14194%2C_Emanuel_Lasker.jpg" alt="Lasker">
+                    <h3>Emanuel Lasker (1894–1921)</h3>
+                    <p data-lang-text="laskerText">
+                        Emanuel Lasker (1868-1941), German, champion 1894-1921. Defeated Steinitz. Lost to Capablanca. Longest reign, psychological approach. Best: Lasker vs Bauer (1889).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Emanuel_Lasker" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Jos%C3%A9_Ra%C3%BAl_Capablanca_1931.jpg" alt="Capablanca">
+                    <h3>José Raúl Capablanca (1921–1927)</h3>
+                    <p data-lang-text="capablancaText">
+                        José Raúl Capablanca (1888-1942), Cuban, 1921-1927. Defeated Lasker. Lost to Alekhine. Endgame master. Best: Capablanca vs Marshall (1918).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Capablanca" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Alexandre_Alekhine_Color.jpg/330px-Alexandre_Alekhine_Color.jpg" alt="Alekhine">
+                    <h3>Alexander Alekhine (1927–1935, 1937–1946)</h3>
+                    <p data-lang-text="alekhineText">
+                        Alexander Alekhine (1892-1946), Russian-French, 1927-1935, 1937-1946. Defeated Capablanca. Lost briefly to Euwe. Aggressive style. Best: Alekhine vs Bogoljubov (1922).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Alexander_Alekhine" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/Max_Euwe_%281945%29.jpg" alt="Euwe">
+                    <h3>Max Euwe (1935–1937)</h3>
+                    <p data-lang-text="euweText">
+                        Max Euwe (1901-1981), Dutch, 1935-1937. Defeated Alekhine. Lost back to Alekhine. Mathematician. Best: Euwe vs Alekhine (1935).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Max_Euwe" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://dgriffinchess.wordpress.com/wp-content/uploads/2021/11/1963-amsterdam-botvinnik-flohr5.jpg" alt="Botvinnik">
+                    <h3>Mikhail Botvinnik (1948–1957, 1958–1960, 1961–1963)</h3>
+                    <p data-lang-text="botvinnikText">
+                        Mikhail Botvinnik (1911-1995), Soviet, 1948-1957, 1958-1960, 1961-1963. Won FIDE tournament in 1948. Lost and regained title multiple times. Scientific approach. Best: Botvinnik vs Capablanca (1938).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Mikhail_Botvinnik" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Interpolisschaaktoernooi_Tilburg_1819_Smyslov_aan_zet%2C_Bestanddeelnr_929-3630.jpg" alt="Smyslov">
+                    <h3>Vasily Smyslov (1957–1958)</h3>
+                    <p data-lang-text="smyslovText">
+                        Vasily Smyslov (1921-2010), Soviet, 1957-1958. Defeated Botvinnik. Lost rematch. Harmonious style. Best: Smyslov vs Botvinnik (1957).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Vasily_Smyslov" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://images.chesscomfiles.com/uploads/v1/images_users/tiny_mce/pete/phpwwexf6.jpeg" alt="Tal">
+                    <h3>Mikhail Tal (1960–1961)</h3>
+                    <p data-lang-text="talText">
+                        Mikhail Tal (1936-1992), Soviet, 1960-1961. Defeated Botvinnik with attacks. Lost rematch. "Magician from Riga". Best: Tal vs Botvinnik (1960 Game 6).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Mikhail_Tal" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Tigran_Petrosian_World_Chess_Champion.jpg" alt="Petrosian">
+                    <h3>Tigran Petrosyan (1963–1969)</h3>
+                    <p data-lang-text="petrosianText">
+                        Tigran Petrosyan (1929-1984), Soviet, 1963-1969. Defeated Botvinnik and Spassky. Lost to Spassky. Defensive master. Best: Petrosian vs Spassky (1966).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Tigran_Petrosian" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Eerste_ronde_IBM-schaaktoernooi%2C_Boris_Spasski%2C_Bestanddeelnr_926-5521.jpg" alt="Spassky">
+                    <h3>Boris Spassky (1969–1972)</h3>
+                    <p data-lang-text="spasskyText">
+                        Boris Spassky (1937-), Soviet, 1969-1972. Defeated Petrosian. Lost to Fischer. Versatile player. Best: Spassky vs Fischer (1972 Game 6).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Boris_Spassky" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://worldchesshof.org/wp-content/uploads/2025/02/BobbyFischer400x400_7.jpg" alt="Fischer">
+                    <h3>Bobby Fischer (1972–1975)</h3>
+                    <p data-lang-text="fischerText">
+                        Bobby Fischer (1943-2008), American, 1972-1975. Defeated Spassky. Forfeited title. Prodigy. Best: Fischer vs Spassky (1972 Game 13).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Bobby_Fischer" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Interpolisschaaktoernooi_Tilburg_Karpov_aan_zet%2C_Bestanddeelnr_929-3627.jpg" alt="Karpov">
+                    <h3>Anatoly Karpov (1975–1985)</h3>
+                    <p data-lang-text="karpovText">
+                        Anatoly Karpov (1951-), Soviet, 1975-1985. Ascended by default. Defended vs Korchnoi. Lost to Kasparov. Best: Karpov vs Kasparov (1985 Game 16).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Anatoly_Karpov" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/msnbc/Components/Photos/050417/050417_kasparov_vmed_7a.jpg" alt="Kasparov">
+                    <h3>Garry Kasparov (1985–2000)</h3>
+                    <p data-lang-text="kasparovText">
+                        Garry Kasparov (1963-), Soviet/Russian, 1985-2000. Defeated Karpov. Abdicated. Dynamic. Best: Kasparov vs Topalov (1999).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Garry_Kasparov" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://images.chesscomfiles.com/uploads/v1/master_player/23b78380-bfea-11e8-911e-91c7582ea741.0aa0c21c.250x250o.8ea07cfdc72b.jpeg" alt="Kramnik">
+                    <h3>Vladimir Kramnik (2000–2007)</h3>
+                    <p data-lang-text="kramnikText">
+                        Vladimir Kramnik (1975-), Russian, 2000-2007. Defeated Kasparov. Reunified title. Lost to Anand. Best: Kramnik vs Kasparov (2000 Game 2).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Vladimir_Kramnik" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://www.chessgames.com/f/12088.jpg" alt="Anand">
+                    <h3>Viswanathan Anand (2007–2013)</h3>
+                    <p data-lang-text="anandText">
+                        Viswanathan Anand (1969-), Indian, 2007-2013. Defeated Kramnik. Lost to Carlsen. Rapid specialist. Best: Anand vs Kramnik (2008).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Viswanathan_Anand" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://i.guim.co.uk/img/media/699cce4914b90ae0ba89787178bc48314d50eb89/0_215_5081_3048/master/5081.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=20e357d35de3b2adeb09c3b400520d39" alt="Carlsen">
+                    <h3>Magnus Carlsen (2013–2023)</h3>
+                    <p data-lang-text="carlsenText">
+                        Magnus Carlsen (1990-), Norwegian, 2013-2023. Defeated Anand. Abdicated. Versatile. Best: Carlsen vs Anand (2013 Game 9).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Magnus_Carlsen" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://images.chesscomfiles.com/uploads/v1/images_users/tiny_mce/BrianN/phphW0e0t.jpeg" alt="Ding Liren">
+                    <h3>Ding Liren (2023–2024)</h3>
+                    <p data-lang-text="dingText">
+                        Ding Liren (1992-), Chinese, 2023-2024. Defeated Nepomniachtchi. Lost to Gukesh. Solid. Best: Ding vs Nepomniachtchi (2023 Game 14).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Ding_Liren" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+                <div class="champ-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Gukesh_in_2025_%28cropped%29.jpg" alt="Gukesh">
+                    <h3>D Gukesh (2024–present)</h3>
+                    <p data-lang-text="gukeshText">
+                        D Gukesh (2006-), Indian, 2024-present. Defeated Ding Liren. Youngest champion. Best: Gukesh vs Caruana (2022).
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Gukesh_D" target="_blank" data-lang-text="learnMore">Learn more</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
